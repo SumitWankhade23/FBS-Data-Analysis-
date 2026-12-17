@@ -1,0 +1,20 @@
+EDA Project: World Happiness Report 2021
+
+1. Project objectives
+The primary objective is to analyse the factors influencing happiness and life satisfaction across different countries in 2021.
+Specific objectives
+1. Identify the happiest and least happy countries in the world.
+2. Compare happiness scores across different geographical regions.
+3. Analyse the relationship between GDP per capita and happiness scores.
+4. Investigate how social support influences people's happiness.
+5. Examine the relationship between healthy life expectancy and happiness.
+6. Analyse how freedom to make life choices affects happiness.
+7. Investigate the relationship between generosity and happiness.
+8. Study how perceptions of corruption relate to happiness scores.
+9. Identify which factors contribute most to a country's happiness score.
+10. Compare economic and social factors across different regions.
+11. Identify countries with high GDP but relatively low happiness scores.
+12. Identify countries with low GDP but relatively high happiness scores.
+13. Examine the distribution and variation of happiness scores.
+14. Identify correlations and patterns among the numerical variables.
+15. Explore outliers and unusual observations in the dataset.
